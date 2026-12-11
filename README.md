@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs [Contractor License Search, CA, TX, WA, OR, LA](https://apify.com/mambalabs/contractor-license-lookup) actor on Apify. Give it a state and a trade to list licensed contractors, or a license number or business name to verify one. Each run reads the state licensing board's own public register.
 
+![Contractor License Search, CA, TX, WA, OR, LA output sample](docs/screenshots/contractor-license-lookup.png)
+
 New on 2026-12-11: every row also carries `days_to_expiration` and `expiring_within_60_days`.
 
 ## What's Inside
