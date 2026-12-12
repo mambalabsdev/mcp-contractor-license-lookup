@@ -1,6 +1,6 @@
 {
   "name": "mcp-contractor-license-lookup",
-  "version": "1.0.2",
+  "version": "1.0.4",
   "description": "MCP server for Contractor License Lookup. Look up contractor licenses or list licensed contractors by trade and city from the California, Texas, Washington, Oregon, and Louisiana state boards: license number, status, expiration, classifications, owners, a",
   "mcpServers": {
     "mcp-contractor-license-lookup": {
